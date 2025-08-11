@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  #cv-print-root {
+    @apply shadow-none;
+  }
+  .profile-pic {
+    print-color-adjust: exact;
+  }
+  .skill-tag {
+    print-color-adjust: exact;
+  }
+  .skills-container {
+    print-color-adjust: exact;
+  }
+}
+
